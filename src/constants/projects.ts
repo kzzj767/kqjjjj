@@ -444,6 +444,7 @@ rules = association_rules(frequent_itemsets, metric='confidence', min_threshold=
   {
     id: 3,
     title: 'KMeans聚类分析实战',
+    datasetName: 'goods_data',
     stage: 'intermediate',
     description: '使用KMeans算法对商品进行聚类分析',
     coreKnowledge: ['KMeans聚类', '特征标准化', '肘部法则', '聚类可视化'],
@@ -834,6 +835,7 @@ print(df['segment'].value_counts())
   {
     id: 5,
     title: '线性回归分析',
+    datasetName: 'sales_data',
     stage: 'advanced',
     description: '使用线性回归预测销量',
     coreKnowledge: ['线性回归', '特征工程', '模型评估', '预测'],
@@ -1043,6 +1045,7 @@ for feature, coef in zip(X.columns, model.coef_):
   {
     id: 6,
     title: '随机森林预测',
+    datasetName: 'sales_data',
     stage: 'advanced',
     description: '使用随机森林进行销量预测',
     coreKnowledge: ['随机森林', '特征重要性', '模型调优', '预测'],
@@ -1242,6 +1245,7 @@ for feature, importance in zip(X.columns, model.feature_importances_):
   {
     id: 7,
     title: '时间序列完整分析',
+    datasetName: 'time_series_sales',
     stage: 'advanced',
     description: '时间序列数据分析与预测',
     coreKnowledge: ['时间序列', '趋势分析', '季节性分析', '预测'],
@@ -1451,6 +1455,7 @@ print(f'上个月销量: {last_month_sales}')
   {
     id: 8,
     title: '综合异常检测',
+    datasetName: 'order_data',
     stage: 'practice',
     description: '检测订单数据中的异常值',
     coreKnowledge: ['异常检测', '统计方法', '可视化', '业务解读'],
@@ -1675,6 +1680,7 @@ print('异常率:', df['is_anomaly'].mean())
   {
     id: 9,
     title: '用户画像系统',
+    datasetName: 'user_behavior',
     stage: 'practice',
     description: '构建用户画像综合项目',
     coreKnowledge: ['用户画像', '特征工程', '聚类', '可视化'],
@@ -1907,6 +1913,7 @@ print(user_profile)
   {
     id: 10,
     title: '销售预测综合项目',
+    datasetName: 'sales_data',
     stage: 'practice',
     description: '综合运用所学知识完成销售预测',
     coreKnowledge: ['数据预处理', '特征工程', '模型选择', '预测'],
